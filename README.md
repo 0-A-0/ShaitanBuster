@@ -1,9 +1,9 @@
 # ShaitanBuster 🩸
 Мясной 2.5D шутер на native Android.  
-Доступен по ссылке: https://www.rustore.ru/catalog/app/com.arthur.shaitanbuster
-## Стек:
+Доступен по [ссылке](https://www.rustore.ru/catalog/app/com.arthur.shaitanbuster).
+## Стек
 Kotlin, Jetpack Compose, Kotlin Coroutines, Flow, Room, Datastore, SoundPool, MediaPlayer.
-## Скриншоты:
+## Скриншоты
 <p align="center">
   <img src="https://github.com/user-attachments/assets/b33e0ef3-648c-4bdd-a40f-9aa151422f74" width="18%" />
   <img src="https://github.com/user-attachments/assets/a207129f-479f-4d51-9c36-06c7f063131b" width="18%" />
@@ -11,6 +11,7 @@ Kotlin, Jetpack Compose, Kotlin Coroutines, Flow, Room, Datastore, SoundPool, Me
   <img src="https://github.com/user-attachments/assets/3504d1c2-3c17-4994-a1ce-caaf7d293a3e" width="18%" />
   <img src="https://github.com/user-attachments/assets/ef5eddb6-6b7e-440c-bfeb-4771cc026e11" width="18%" />
 </p>
+
 ### 🏗 Архитектура движка
 ```mermaid
 graph TD
